@@ -1,0 +1,11 @@
+{
+  "name": "wei",
+  "private": true,
+  "scripts": {
+    "dev:web": "pnpm --filter web dev",
+    "dev:bridge": "pnpm --filter bridge dev",
+    "build": "pnpm --filter web build",
+    "lint": "pnpm -r lint"
+  },
+  "packageManager": "pnpm@9.15.4"
+}
